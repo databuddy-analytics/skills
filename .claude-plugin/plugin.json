@@ -1,6 +1,6 @@
 {
   "name": "databuddy",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "See why your traffic, signups or errors moved. Ask Claude about your Databuddy web and product analytics, funnels, Web Vitals and replays, and add Databuddy tracking to your app. Session replay and identified users record how your visitors use your site: replays mask page text and typed input by default and follow your consent setting, and the plugin reminds you to tell visitors in your privacy policy.",
   "author": {
     "name": "Databuddy",
